@@ -1,4 +1,5 @@
 data/*.json
+data/sessions/
 *.log
 .DS_Store
 Thumbs.db
